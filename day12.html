@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <style>
+    body {
+      background: radial-gradient(circle, rgb(127, 174, 215), rgb(203, 175, 121));
+    }
+  </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DAY 12</title>
+</head>
+<body>
+  <div style="text-align: center;">
+  <h1 style="color: brown;">Grid Layout (2D Cinematic Sections)</h1>
+</div>
+  <p>CSS Grid layout, the true 2D powerhouse of web design.<br>
+    If flexbox is like arranging actors in a line,<br>
+    Grid is like directing an entire cinematic scene- rows, columns and perfect control.
+  </p>
+  <h2>What is CSS Grid?</h2>
+  <p>CSS Grid Layout is a layout system designed for two - dimensial layouts:</p>
+  <ul>
+    <li>You control rows and columns simultaneously</li>
+    <li>Ideal for complex sections, page layouts and responsive designs.</li>
+  </ul>
+  <ol>
+    <h3><li>Basic Setup</li></h3>
+    <b>CSS</b>
+    <p style="color: green;">.container{<br> 
+    display: grid;<br>
+    }<br>
+    </p>
+    <p>Now all child elements become grid items.</p>
+    <h3><li>Defining Rows & Columns</li></h3>
+    <p>Use "Grid-template-columns" and "Grid-template-rows":</p>
+    <b>CSS</b>
+    <p style="color: green;">.container{<br>
+    display:grid;<br>
+    grid-template-columns:200px 1fr 200px; <br>
+    grid-template-rows:100px 300px; <br>
+    }</p>
+    <b>Meaning:</b>
+    <ul>
+      <li>3 columns: fixed-flexible-fixed</li>
+      <li>2 rows: header and content</li>
+    </ul>
+    <h3><li>Grid Units</li></h3>
+    <table>
+      <tr>
+        <th>Unit</th>
+        <th>Description</th>
+      </tr>
+      <tr>
+        <td style="color: rgb(132, 0, 255);">px</td>
+        <td>Fixed Size</td>
+      </tr>
+      <tr>
+        <td style="color: rgb(132, 0, 255);">%</td>
+        <td>Relative to container</td>
+      </tr>
+      <tr>
+        <td style="color: rgb(132, 0, 255);">fr</td>
+        <td>Fraction of available space</td>
+      </tr>
+      <tr>
+        <td style="color: rgb(132, 0, 255);">auto</td>
+        <td>Size based on content</td>
+      </tr>
+    </table>
+    <h3><li>Cinematic Layout Example</li></h3>
+    <b>HTML:</b>
+    <p style="color: green;">
+      < div class = "grid-container" ><br>
+      < div class = "header"> Header < / div ><br>
+      < div class = "sidebar"> Sidebar < / div ><br>
+      < div class = "main"> Main Content < / div ><br>
+      < div class = "extra"> Extra Panel < / div ><br>
+      < div class = "footer"> Footer < / div ><br>
+    </p>
+    <b>CSS:</b>
+    <ul>
+      <li><p style="color: green;">grid-container{<br>
+      display:grid;<br>
+      grid-template-columns:1fr 2fr 1fr;<br>
+      grid-template-rows:100px 400px 100px;<br>
+      gap:10px;<br>
+      height:100vh;<br>
+    }<br>
+    </p></li>
+    <li><p style="color: green;">header{<br>
+      grid-column:1/4;<br>
+      background:#2c3e50;<br>
+      color:white;<br>
+    }<br>
+    </p></li>
+    <li><p style="color: green;">sidebar{<br>
+      grid-column:1/2;<br>
+      background:#ecf0f1;<br>
+    }<br>
+    </p></li>
+    <li><p style="color: green;">main{<br>
+      grid-column:2/3;<br>
+      background:#3498db;<br>
+      color:white;<br>
+    }<br>
+    </p></li>
+    <li><p style="color: green;">extra{<br>
+      grid-column:3/4;<br>
+      background:#bdc3c7;<br>
+    }<br>
+    </p></li>
+    <li><p style="color: green;">footer{<br>
+      grid-column:1/4;<br>
+      background:#2c3e50;<br>
+      color:white;<br>
+    }<br>
+    </p></li>
+  </ul>
+  <b>Results:</b>
+  <p>A full- page cinematic layout with header, 3-column content and footer.</p>
+  <h3><li>Grid Shorthand</li></h3>
+  <b>CSS</b>
+  <p style="color: green;">grid-template:<br>
+    "header header header" 100px<br>
+    "sidebar main extra" 400px<br>
+    "footer footer footer" 100px<br>
+    /1fr 2fr 1fr ;<br>
+  </p>
+  <p>Use 'grid-area' in child elements to match names.</p>
+  <b>Recap:</b>
+  <br>
+  <br>
+  <table>
+    <tr>
+      <th>Property</th>
+      <th>Purpose</th>
+    </tr>
+    <tr>
+      <td style="color: rgb(132, 0, 255);">display grid</td>
+      <td>Activates grid</td>
+    </tr>
+    <tr>
+      <td style="color: rgb(132, 0, 255);">grid-template-columns</td>
+      <td>Defines column sizes</td>
+    </tr>
+    <tr>
+      <td style="color: rgb(132, 0, 255);">grid-template-rows</td>
+      <td>Defines row sizes</td>
+    </tr>
+    <tr>
+      <td style="color: rgb(132, 0, 255);">grid column/grid row</td>
+      <td>Positioning items</td>
+    </tr>
+    <tr>
+      <td style="color: rgb(132, 0, 255);">gap</td>
+      <td>Adds spacing between items</td>
+    </tr>
+  </table>
+  </ol>
+  <h3 style="color: rgb(0, 242, 255);background-color: black; display: inline-block; padding: 4px 8px;">NOTES</h3>
+  <ul>
+    <li>1fr 2fr 1fr= 3 columns:left,center,right.</li>
+    <li>100px 300px= 2 rows :top and bottom.</li>
+    <li><b>CSS</b></li>
+  <p style="color: green;">.container{<br>
+    display:grid;<br>
+    grid-template-column:1fr 2fr 1fr;<br>
+    grid-template-rows:100px 300px;<br>
+  }<br>
+  </p>
+  </ul>
+  <h4 style="color:red;">DAY 12 COMPLETE</h4>
+  <h5>07/08/25</h5>
+</body>
+</html>

@@ -1,0 +1,133 @@
+/* Reset and base styles */
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  color: white;
+}
+
+/* Hero Section */
+.hero {
+  position: relative;
+  background-image: url(day24image.jpg);
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+/* Overlay */
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.6);
+  z-index: 1;
+}
+
+/* Content */
+.hero-content {
+  position: relative;
+  z-index: 2;
+  padding: 0 20px;
+}
+
+.hero-content h1 {
+  font-size: 32px;
+  color: #0ff;
+  text-shadow:
+    0 0 5px rgb(255, 0, 225),
+    0 0 10px rgb(255, 0, 225),
+    0 0 20px rgb(255, 0, 225),
+    0 0 40px rgb(255, 0, 225);
+  margin-bottom: 10px;
+}
+
+.hero-content p {
+  font-size: 16px;
+  color: #ccc;
+  text-shadow: 0 0 5px #0ff;
+}
+
+/* Neon Button */
+.neon-btn {
+  background-color: black;
+  color: #0ff;
+  border: 2px solid #0ff;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  text-shadow: 0 0 5px #0ff;
+  box-shadow: 0 0 5px #0ff, 0 0 10px #0ff;
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.neon-btn:hover {
+  box-shadow: 0 0 15px #0ff, 0 0 25px #0ff;
+  transform: scale(1.05);
+}
+
+/* Scroll Cue */
+.scroll-cue {
+  position: absolute;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 32px;
+  color: #0ff;
+  text-shadow: 0 0 10px #0ff;
+  animation: float 2s ease-in-out infinite;
+  z-index: 2;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateX(-50%) translateY(0);
+  }
+  50% {
+    transform: translateX(-50%) translateY(-10px);
+  }
+}
+
+/* Scroll Reveal Animation */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.reveal {
+  opacity: 0;
+  animation: fadeUp 1s ease-out forwards;
+  animation-delay: 0.3s;
+}
+
+/* Responsive Design */
+@media (min-width: 768px) {
+  .hero-content h1 {
+    font-size: 48px;
+  }
+
+  .hero-content p {
+    font-size: 20px;
+    text-shadow:
+      0 0 5px #0ff,
+      0 0 10px #0ff;
+  }
+
+  .neon-btn {
+    font-size: 18px;
+    padding: 12px 30px;
+  }
+}

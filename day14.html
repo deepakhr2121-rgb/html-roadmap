@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DAY 14</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+      }
+
+      header {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        background-color: #333;
+        color: white;
+        padding: 15px;
+        z-index: 1000;
+        text-align: center;
+      }
+
+      main {
+        margin-top: 80px;
+        padding: 20px;
+        height: 1500px;
+        background: #f4f4f4;
+      }
+
+      .floating-btn {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        background-color: crimson;
+        color: white;
+        padding: 12px 20px;
+        border-radius: 50px;
+        text-decoration: none;
+        font-weight: bold;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+        z-index: 999;
+      }
+
+      .floating-btn:hover {
+        background-color: darkred;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Create: A New Project</h1>
+    </header>
+
+    <main>
+      <h3>What we'll Build</h3>
+      <ul>
+        <li>A header that stays at the top of the screen while scrolling</li>
+        <li>A main content section with scrollable text</li>
+        <li>A floating button at the bottom-right corner</li>
+      </ul>
+
+      <table border="1">
+        <thead>
+          <tr>
+            <th>Feature</th>
+            <th>Concept Used</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Sticky Header</td>
+            <td>Position fixed + z-index</td>
+          </tr>
+          <tr>
+            <td>Scrollable content</td>
+            <td>Margin-top to avoid overlap</td>
+          </tr>
+          <tr>
+            <td>Floating button</td>
+            <td>Position: fixed + bottom/right</td>
+          </tr>
+          <tr>
+            <td>Layering</td>
+            <td>z-index to control stacking</td>
+          </tr>
+        </tbody>
+      </table>
+      <h4>DAY 14 COMPLETE</h4>
+      <h5>09/08/25</h5>
+    </main>
+    <a
+      href="http://www.youtube.com/@Deepuugamer01"
+      target="_blank"
+      class="floating-btn"
+      >CHANNEL</a
+    >
+  </body>
+</html>

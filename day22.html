@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <style>
+        .ok{
+          color: blue;
+        }
+
+        table {
+  width: 80%;
+  margin: 30px auto;
+  border-collapse: collapse;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+th, td {
+  padding: 12px 20px;
+  border: 2px solid #333;
+  text-align: left;
+}
+
+thead {
+  background-color: #333;
+  color: white;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+tbody tr:hover {
+  background-color: #ffe0e0;
+  transition: background-color 0.3s ease;
+}
+    </style>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DAY 22</title>
+  </head>
+  <body>
+    <h1>CSS animations(Keyframe, fade-in)</h1>
+    <h3>What are CSS Animations?</h3>
+    <p>
+      CSS animations let you define how an element changes over time using
+      @keyframes.
+    </p>
+    <b>CSS</b>
+    <p style="color: green">
+      @keyframes fade - in {<br />
+      from {opacity:0;}<br />
+      to {opacity:1;}<br />
+      }
+    </p>
+    <p>Then apply it to an element:</p>
+    <b>CSS</b>
+    <p style="color: green">
+      .element{<br />
+      animation : fade in 1s ease - in ;<br />
+      }
+    </p>
+    <ol>
+      <li class="ok">Fade-in Animation</li>
+      <b>HTML:</b>
+      <p style="color: green">
+        &lt;h1 class= "Fade-in" &gt; Welcome &lt;/h1&gt;
+      </p>
+      <b>CSS</b>
+      <p style="color: green">
+        @keyframes fade in {<br />
+        from{<br />
+        opacity:0;<br />
+        transform:translate Y(20px);<br />
+        }<br />
+        to {<br />
+        opacity:1;<br />
+        transform:translate Y(0);<br />
+        }<br />
+        }<br />
+        .fade-in{<br />
+        animation:fade in 1s ease-out;<br />
+        }
+      </p>
+      <b>Result: Text fades in and slides up smoothly</b><br>
+      <br>
+      <li class="ok">Slide-In from left</li>
+      <br>
+      <b>CSS</b>
+      <p style="color: green">
+        @keyframes slideInLeft {<br />
+        from {<br />
+        transform: translateX(-100%);<br />
+        opacity: 0;<br />
+        }<br />
+        to {<br />
+        transform: translateX(0);<br />
+        opacity: 1;<br />
+        }<br />
+        }<br />
+        <br />
+        .slide-left {<br />
+        animation: slideInLeft 0.8s ease-out;<br />
+        }
+      </p>
+      <table border="2">
+        <thead>
+          <tr>
+            <th colspan="2" style="text-align: center;">Animation Properties</th>
+          </tr>
+          <tr>
+            <th>Property</th>
+            <th>Description</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>animation-name</td>
+            <td>Name of the keyframe</td>
+          </tr>
+          <tr>
+            <td>animation-duration</td>
+            <td>How long it runs</td>
+          </tr>
+          <tr>
+            <td>animation-timing-function</td>
+            <td>Speed curve (ease, linear, etc.)</td>
+          </tr>
+          <tr>
+            <td>animation-delay</td>
+            <td>Wait before starting</td>
+          </tr>
+          <tr>
+            <td>animation-iteration-count</td>
+            <td>How many times it runs</td>
+          </tr>
+          <tr>
+            <td>animation-fill-mode</td>
+            <td>Keeps final state (forwards)</td>
+          </tr>
+        </tbody>
+      </table>
+    </ol>
+    <h4>DAY 22 COMPLETE</h4>
+    <h5>17/08/25</h5>
+  </body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DAY 05</title>
+     <style>
+    /* Step 2: Reset default spacing */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* Step 3: Center everything inside body */
+    body {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      min-height: 100vh;
+      padding: 20px;
+      font-family: Arial, sans-serif;
+      background-color: #f9f9f9;
+    }
+
+    /* Step 4: Style lists and form elements */
+    ul, ol {
+      text-align: left;
+      max-width: 600px;
+      margin-bottom: 20px;
+    }
+
+    p {
+      max-width: 600px;
+      margin: 10px 0;
+    }
+
+    input[type="text"],
+    textarea {
+      display: block;
+      margin: 10px auto;
+      padding: 8px;
+      width: 80%;
+      max-width: 400px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+
+    input[type="submit"] {
+      margin: 20px auto;
+      padding: 10px 20px;
+      background-color: #4caf50;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #45a049;
+    }
+  </style>
+  </head>
+  <body>
+    <h1>Forms(Input, Textarea, Submit)</h1>
+    <ol>
+      <h3><li>What is a Form?</li></h3>
+      <p>A form is a section where users can enter information and submit it.</p>
+      It's used for: 
+      <ul>
+        <li>Contact Pages</li>
+        <li>Feedabck Forms</li>
+        <li>Quiz Answers</li>
+        <li>Login/ Signup Pages</li>
+      </ul>
+      <h3><li>Basic Form Structure</li></h3>
+      <p>< Form action = " submit . html " method = " post " > </p>
+      <p><----------------!--------Form Elements-------------> </p>
+        <p>< / form > </p>
+        <h4>Explanation:</h4>
+        <ul>
+            <li><b>Action:</b> Where the form data goes after submission (can be another page or server).</li>
+            <li><b>Method:</b> Usually "post" or "get"-defines how data is sent.</li>
+        </ul>
+      <h3><li>Input field( < input > )</li></h3>
+      <p>Used to take short text input like name, email, roll number.</p>
+      <p>< input type=" text " placeholder=" Enter your name "></p>
+      <h4>Attributes</h4>
+      <ul>
+        <li><b>type=" text":</b> Text input</li>
+        <li><b>placeholder:</b> Hint text inside box</li>
+      </ul>
+      <h3><li>Textarea ( < textarea > )</li></h3>
+      <p>Used for longer text-like feedback, answers or comments.</p>
+      <p>< textarea rows  ="4"   cols="50"    placeholder= "Write your feedback here..." > < / textarea > </p>
+      <h4>Attributes</h4>
+      <ul>
+        <li><b>Rows:</b> Numbers of visible lines</li>
+        <li><b>Cols:</b> Width of the box</li>
+      </ul>
+      <h3><li>Submit Button ( < input type = " submit " > )</li></h3>
+      <p>Used to send the form data.</p>
+      <p> < input type="submit" value="Submit"></p>
+    </ol>
+    <h4>DAY 5 COMPLETE</h4>
+    <h5>31/07/25</h5>
+  </body>
+</html>

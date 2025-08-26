@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DAY 16</title>
+  </head>
+  <body>
+    <h1>Glowing Text, Neon Buttons</h1>
+    <ol>
+      <li><h3>Glowing Text with 'text-shadow'</h3></li>
+      <p>Use 'text-shadow' to create a glowing effect around your text</p>
+      <b>HTML:</b>
+      <p style="color: green">
+        < h 1 class = " glow - text " > Welcome ! < / h1 >
+      </p>
+      <b>CSS:</b>
+      <p style="color: green">
+        .glow-text {<br />
+        color: #0ff;<br />
+        font-size: 48px;<br />
+        text-align: center;<br />
+        text-shadow: 0 0 5px #0ff, 0 0 10px #0ff, 0 0 20px #0ff;<br />
+        font-family: 'Segoe UI', sans-serif;<br />
+        }
+      </p>
+      <b>Results:</b>
+      <p>Bright cyan glow around the text — like neon signage.</p>
+      <li><h3>Neon Button with 'box-shadow'</h3></li>
+      <p>Use 'box-shadow' and 'hover' to make buttons glow like neon lights.</p>
+      <b>HTML:</b>
+      <p style="color: green">
+        < button class = " neon-btn " > Click Me < / button >
+      </p>
+      <b>CSS:</b>
+      <p style="color: green">
+        .neon-btn {<br />
+        background-color: black;<br />
+        color: #0ff;<br />
+        border: 2px solid #0ff;<br />
+        padding: 12px 24px;<br />
+        font-size: 18px;<br />
+        border-radius: 5px;<br />
+        cursor: pointer;<br />
+        text-shadow: 0 0 5px #0ff;<br />
+        box-shadow: 0 0 5px #0ff, 0 0 10px #0ff;<br />
+        transition: box-shadow 0.3s ease;<br />
+        }<br />
+        <br />
+        .neon-btn:hover {<br />
+        box-shadow: 0 0 10px #0ff, 0 0 20px #0ff, 0 0 30px #0ff;<br />
+        }
+      </p>
+      <b>Result:</b>
+      <p>Button glows on hover — like a cyberpunk UI</p>
+      <h3>Neon Variannt:</h3>
+      <b>CSS:</b>
+      <p style="color: green">
+        .pink-btn {<br />
+        background-color: black;<br />
+        color: #f0f;<br />
+        border: 2px solid #f0f;<br />
+        text-shadow: 0 0 5px #f0f;<br />
+        box-shadow: 0 0 5px #f0f, 0 0 10px #f0f;<br />
+        }<br />
+        <br />
+        .pink-btn:hover {<br />
+        box-shadow: 0 0 15px #f0f, 0 0 25px #f0f;<br />
+        }
+      </p>
+      <table border="2">
+      <thead>
+        <tr>
+          <th colspan="3">Recap Table</th>
+        </tr>
+        <tr>
+          <th>Feature</th>
+          <th>Property</th>
+          <th>Example</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Glowing Text</td>
+          <td>text shadow</td>
+          <td>0 0 10px #0ff</td>
+        </tr>
+        <tr>
+          <td>Neon Button</td>
+          <td>box:shadow</td>
+          <td>0 0 20px #0ff</td>
+        </tr>
+        <tr>
+          <td>Hover Button</td>
+          <td>:hover + box-shadow</td>
+          <td>button:hover {box-shadow}</td>
+        </tr>
+      </tbody>
+    </table>
+    </ol>
+    <h4>DAY 16 COMPLETE</h4>
+    <h5>11/08/25</h5>
+  </body>
+</html>

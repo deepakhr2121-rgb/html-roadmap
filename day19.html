@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DAY 19</title>
+  </head>
+  <body>
+    <ul>
+      <h1>Media Queries & Responsive Design</h1>
+      <h3><li>What are Media Queries?</li></h3>
+      <p>
+        Media queries let you apply CSS based on screen size or device type.
+      </p>
+      <b>CSS:</b>
+      <p style="color: green">
+        @media (max-width: 768px) {<br />
+        /* Styles for tablets and smaller screens */<br />
+        }
+      </p>
+      <b>You can target:</b>
+      <ul>
+        <li>max-width → screens up to a certain size</li>
+        <li>min-width → screens starting from a certain siz</li>
+      </ul>
+      <h3><li>Why use Media Queries</li></h3>
+      <ul>
+        <li>Make layouts adapt to different devices</li>
+        <li>Hide/show elements based on screen size</li>
+        <li>Adjust font sizes, spacing, and layout</li>
+      </ul>
+      <b>Example: Responsive Hero Section</b>
+      <p>Let's make Day 18 hero section responsive.</p>
+      <h3><li>Base CSS(for desktop)</li></h3>
+      <b>CSS:</b>
+      <p style="color: green">
+        .glow-text {<br />
+        font-size: 48px;<br />
+        }<br />
+        <br />
+        .neon-btn {<br />
+        font-size: 18px;<br />
+        padding: 12px 24px;<br />
+        }
+      </p>
+      <h3><li>Media Query for Mobile</li></h3>
+      <b>CSS:</b>
+      <p style="color: green">
+        @media (max-width: 600px) {<br />
+        .glow-text {<br />
+        font-size: 32px;<br />
+        }<br />
+        <br />
+        .neon-btn {<br />
+        font-size: 16px;<br />
+        padding: 10px 20px;<br />
+        }<br />
+        <br />
+        .content {<br />
+        padding: 0 20px;<br />
+        }<br />
+        }
+      </p>
+      <b>Result:</b>
+      <p>On small screens, text and button shrink, and spacing adjusts.</p>
+      <h3><li>Common Breakpoints</li></h3>
+      <table border="2">
+        <thead>
+          <tr>
+            <th>Device</th>
+            <th>Width</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Mobile</td>
+            <td>max-width: 600px</td>
+          </tr>
+          <tr>
+            <td>Tablet</td>
+            <td>max-width: 768px</td>
+          </tr>
+          <tr>
+            <td>Small Laptop</td>
+            <td>max-width: 1024px</td>
+          </tr>
+          <tr>
+            <td>Desktop</td>
+            <td>min-width: 1025px</td>
+          </tr>
+        </tbody>
+      </table>
+      <h3><li>Recap Table</li></h3>
+      <table border="1">
+        <thead>
+          <tr>
+            <th>Feature</th>
+            <th>Syntax</th>
+            <th>Purpose</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Media Query</td>
+            <td>@media (max-width: 768px)</td>
+            <td>Target screen size</td>
+          </tr>
+          <tr>
+            <td>Responsive Font</td>
+            <td>font-size inside query</td>
+            <td>Adjust text</td>
+          </tr>
+          <tr>
+            <td>Responsive layout</td>
+            <td>flex-direction: column</td>
+            <td>Stack items</td>
+          </tr>
+        </tbody>
+      </table>
+    </ul>
+    <h4>DAY 19 COMPLETE</h4>
+    <h5>14/08/25</h5>
+  </body>
+</html>

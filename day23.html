@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DAY 23</title>
+  </head>
+  <body>
+    <h1 style="text-align: center">
+      Slide-In, Pulse, Bounce Effects with @keyframes
+    </h1>
+    <ol>
+      <h3><li>Slide-In Effect</li></h3>
+      <p>Slide an element from the left, right, top or bottom.</p>
+      <b style="color: blue">Slide-In from left</b
+      ><br />
+      <b>CSS</b>
+      <p style="color: green">
+        @keyframes slideinleft{<br />
+        from{<br />
+        transform: translate X(-100%);<br />
+        opacity:0;<br />
+        }<br />
+        to{ transform: translate X(0);<br />
+        opacity:1;<br />
+        }<br />
+        }<br />
+        <br />
+        .slide-left{<br />
+        animation:slideinleft 0.8s ease-out;<br />
+        }<br />
+      </p>
+      <p>Use on headings, cards or sections when they appear</p>
+      <h3><li>Pulse-Effect</li></h3>
+      <p>
+        Make an element gently grow and shrink-great for buttons or
+        call-to-actions
+      </p>
+      <b>CSS</b>
+      <p style="color: green">
+        @keyframes pulse{<br />
+        0%{<br />
+        transform:scale(1);<br />
+        }<br />
+        50%{<br />
+        transform:scale(1.05);<br />
+        }<br />
+        100%{<br />
+        transform:scale(1);<br />
+        }<br />
+        }<br />
+        .pulse{<br />
+        animation:pulse 1s ease-in-out infinite;<br />
+        }<br />
+      </p>
+      <p>Use on buttons to grab attention without being too flashy.</p>
+      <h3><li>Bounce Effect</li></h3>
+      <p>Make an element bounce vertically-plaful and eye-catching</p>
+      <b>CSS</b>
+      <p style="color: green">
+        @keyframes bounce{<br />
+        0%, 100%{<br />
+        transform:translate Y(0);<br />
+        }<br />
+        50%{<br />
+        transform:translate Y(-20px);<br />
+        }<br />
+        }<br />
+        <br />
+        .bounce{<br />
+        animation:bounce 0.6s ease-in-out infinite;<br />
+        }<br />
+      </p>
+      <p>Use on icons, arrows or floating buttons.</p>
+      <h4>DAY 23 COMPLETE</h4>
+      <h4>18/08/25</h4>
+    </ol>
+  </body>
+</html>

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <style>
+    body {
+      background: linear-gradient(to right, rgb(204, 130, 182), rgb(255, 255, 255), rgb(105, 105, 106));
+    }
+  </style>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DAY 11</title>
+</head>
+<body>
+    <h1 style="color: red;">Flexbox basics(Row/ Column layout)</h1>
+    <h2>What is Flexbox?</h2>
+    <p>Flexbox (Flexible Box layout) is a CSS layout model that helps you:</p>
+    <ul style="color: rgb(25, 47, 186);">
+        <li>Align items in row or columns.</li>
+        <li>Control spacing, wrapping and alignment.</li>
+        <li>Make responsive designs easily.</li>
+    </ul>
+    <ol>
+        <h3><li>Setting up Flexbox</li></h3>
+        <ul>
+        <li><p><b>Apply Display:</b> flex to a container:<br></li>
+            <li><b>CSS</b></li></p>
+           <p style="color: green;"> .container{<br>
+                display:flex;<br>
+            }
+        </p>
+        <li><p>Now all child elements inside ".container" become flex items.</p></li>
+        </ul>
+        <h3><li>Row Layout(Default)</li></h3>
+        <p>Flexbox arranges items horizontally by default.<br>
+            <ul>
+            <h4><li>Example:</li></h4>
+            <li><b>HTML</b></li>
+        </p>
+        <p style="color: green;">
+            < div class ="container" ><br>
+            < div class ="box" >Box 1 < / div ><br>
+            < div class ="box" >Box 2 < / div ><br>
+            < div class ="box" >Box 3 < / div ><br>
+            < / div ><br>
+        </p>
+        <li><b>CSS</b></li>
+        <p style="color: green;">
+            .container{<br>
+                display:flex;<br>
+            }<br>
+        </p>
+        <p style="color: green;">
+            .box{<br>
+            Width:100 px ;<br>
+            Height:100 px ;<br>
+            background-color:lightblue ;<br>
+            margin:10 px ;<br>
+            text-align:center ;<br>
+            line-height:100 px ;<br>
+        }
+        </p>
+        <li><b>Results:</b> Boxes appear side by side in a row</li>
+        </ul>
+        <h3><li>Column Layout</li></h3>
+        <ul>
+        <li>Use flex-direction; column to stack items vertically.</li>
+        <h4><li>Example:</li></h4>
+        <li><b>CSS</b></li>
+         <p style="color: green;">
+            .container{<br>
+                display:flex;<br>
+                flex-direction:column;<br>
+            }<br>
+        </p>
+        <li><b>Results:</b> Boxes appear one below the other.</li>
+        </ul>
+        <h3><li>Spacing & Alignment</li></h3>
+        <table>
+            <tr>
+                <th>Proerty</th>
+                <th>Use</th>
+            </tr>
+            <tr>
+                <td>Justify Content</td>
+                <td>Horizontal Alignment</td>
+            </tr>
+            <tr>
+                <td>Align-items</td>
+                <td>Vertical Aligment</td>
+            </tr>
+        </table>
+        <ul>
+        <li><h4>Common Values</h4></li>
+        <ol type="i">
+            <li>Center</li>
+            <li>Space- between</li>
+            <li>Space- around</li>
+            <li>flex-start</li>
+            <li>flex-end</li>
+        </ol>
+        <li><h4>Example:</h4></li>
+        <li><b>CSS</b></li>
+        <p style="color: green;">.container{<br>
+            display:flex;<br>
+            Justify-content:center;<br>
+            align-items:center;<br>
+            height:300 px;<br>
+        }<br>
+        </p>
+        </ul>
+        <table>
+            <tr>
+                <th>Property</th>
+                <th>Purpose</th>
+            </tr>
+            <tr>
+                <td>display:flex</td>
+                <td>Activates flexbox</td>
+            </tr>
+            <tr>
+                <td>flex-direction</td>
+                <td>Row or column layout</td>
+            </tr>
+            <tr>
+                <td>Justify-content</td>
+                <td>Horizontal alignment</td>
+            </tr>
+            <tr>
+                <td>Align-items</td>
+                <td>Vertical alignment</td>
+            </tr>
+        </table>
+    </ol>
+    <h4>DAY 11 COMPLETE</h4>
+    <h5>06/08/25</h5>
+</body>
+</html>

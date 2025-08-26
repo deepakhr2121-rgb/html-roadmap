@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DAY 17</title>
+  </head>
+  <body>
+    <h1>Background images,overlays</h1>
+    <ol>
+      <li><h3>Adding a background image</h3></li>
+      <p>Use 'background-image' to set an image behind your content.</p>
+      <b>CSS:</b>
+      <p style="color: green">
+        .hero {<br />
+        background-image: url('your-image.jpg');<br />
+        background-size: cover;<br />
+        background-position: center;<br />
+        height: 100vh;<br />
+        color: white;<br />
+        display: flex;<br />
+        align-items: center;<br />
+        justify-content: center;<br />
+        font-size: 48px;<br />
+        }
+      </p>
+      <b>Key Properties:</b>
+      <ul>
+        <li>background-size: cover → fills the container</li>
+        <li>background-position: center → centers the image</li>
+        <li>height: 100vh → full screen height</li>
+      </ul>
+      <li><h3>Adding an overlay(Dark or Color Tint)</h3></li>
+      <p>Use a second layer over the image to make text readable.</p>
+      <b>HTML:</b>
+      <p style="color: green">
+        < div class = " hero " ><br />
+        < div class = " overlay " > < / div ><br />
+        < h1 > Welcome < / h1 ><br />
+        < / div >
+      </p>
+      <b>CSS:</b>
+      <p style="color: green">
+        .hero {<br />
+        position: relative;<br />
+        background-image: url('your-image.jpg');<br />
+        background-size: cover;<br />
+        background-position: center;<br />
+        height: 100vh;<br />
+        color: white;<br />
+        display: flex;<br />
+        align-items: center;<br />
+        justify-content: center;<br />
+        }<br />
+        <br />
+        .overlay {<br />
+        position: absolute;<br />
+        top: 0;<br />
+        left: 0;<br />
+        width: 100%;<br />
+        height: 100%;<br />
+        background-color: rgba(0, 0, 0, 0.5); /* semi-transparent black */<br />
+        z-index: 1;<br />
+        }<br />
+        <br />
+        .hero h1 {<br />
+        position: relative;<br />
+        z-index: 2;<br />
+        font-size: 48px;<br />
+        }
+      </p>
+      <b>Result:</b>
+      <p>Background image with a dark overlay and readable glowing text.</p>
+      <li><h3>Colored Overlay variants</h3></li>
+      <table border="2">
+        <thead>
+          <tr>
+            <th>Color</th>
+            <th>CSS</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Black</td>
+            <td>rgba(0, 0, 0, 0.5)</td>
+          </tr>
+          <tr>
+            <td>White</td>
+            <td>rgba(255, 255, 255, 0.3)</td>
+          </tr>
+          <tr>
+            <td>Blue</td>
+            <td>rgba(0, 0, 255, 0.3)</td>
+          </tr>
+          <tr>
+            <td>Gradient</td>
+            <td>linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.8))</td>
+          </tr>
+        </tbody>
+    </table>
+    <br>
+    <b>RECAP</b>
+      <table border="1">
+        <thead>
+          <tr>
+            <th colspan="3">Recap Table</th>
+          </tr>
+          <tr>
+            <th>Feature</th>
+            <th>Property</th>
+            <th>Purpose</th>
+          </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>background image</td>
+                <td>url()</td>
+                <td>Sets image</td>
+            </tr>
+            <tr>
+                <td>background size</td>
+                <td>cover</td>
+                <td>Fills container</td>
+            </tr>
+            <tr>
+                <td>overlay</td>
+                <td>rgba(),or gradient</td>
+                <td>Adds tint</td>
+            </tr>
+            <tr>
+                <td>z-index</td>
+                <td>layer control</td>
+                <td>Keep text above overlay</td>
+            </tr>
+        </tbody>
+      </table>
+      <h4>DAY 17 COMPLETE</h4>
+      <h5>12/08/25</h5>
+    </ol>
+  </body>
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DAY 15</title>
+  </head>
+  <body>
+    <h1>Transitions, Hover effects</h1>
+    <h3>What is a Transition?</h3>
+    <p>
+      A transition lets you animate changes in CSS propertie- like color, size,
+      position-smoothly over time.
+    </p>
+    <b>CSS:</b>
+    <p style="color: green">
+      .element {<br />
+      transition: all 0.3s ease;<br />
+      }
+    </p>
+    <ul>
+      <li><b>all</b>: applies to all properties</li>
+      <li><b>0.3s</b>: duration (300 milliseconds)</li>
+      <li>
+        <b>ease</b>: timing function (can be linear, ease-in, ease-out, etc.)
+      </li>
+    </ul>
+    <h3>What is a Hover Effect?</h3>
+    <p>
+      A hover effect changes the style of an element when the user hovers over
+      it with the mouse.
+    </p>
+    <b>CSS:</b>
+    <p style="color: green">
+      .button:hover {<br />
+      background-color: blue;<br />
+      color: white;<br />
+      }
+    </p>
+    <h3>Example: Button with Hover + Tranisition</h3>
+    <b>HTML</b>
+    <p style="color: green">< button class = " btn " > Click Me < / button ></p>
+    <b>CSS</b>
+    <p style="color: green">
+      .btn {<br />
+      background-color: #3498db;<br />
+      color: white;<br />
+      padding: 12px 24px;<br />
+      border: none;<br />
+      border-radius: 5px;<br />
+      font-size: 18px;<br />
+      cursor: pointer;<br />
+      transition: background-color 0.3s ease, transform 0.3s ease;<br />
+      }<br />
+      <br />
+      .btn:hover {<br />
+      background-color: #2ecc71;<br />
+      transform: scale(1.05);<br />
+      }
+    </p>
+    <b>Result:</b>
+    <p>Button changes color and slightly grows when hovered.</p>
+    <h3>Example:Card Hover Effect</h3>
+    <b>HTML:</b>
+    <p style="color: green">
+      < div class=" card " ><br />
+      < h3 > Card Title < / h3 ><br />
+      < p >This is a hoverable card.< / p ><br />
+      < / div >
+    </p>
+    <b>CSS:</b>
+    <p style="color: green">
+      .card {<br />
+      width: 300px;<br />
+      padding: 20px;<br />
+      background: white;<br />
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);<br />
+      transition: box-shadow 0.3s ease, transform 0.3s ease;<br />
+      }<br />
+      <br />
+      .card:hover {<br />
+      box-shadow: 0 8px 16px rgba(0,0,0,0.3);<br />
+      transform: translateY(-5px);<br />
+      }
+    </p>
+    <b>Result:</b>
+    <p>Card lifts up and shadow deepens on hover — like a real UI component.</p>
+    <table border="2">
+      <thead>
+        <tr>
+          <th colspan="3">Recap Table</th>
+        </tr>
+        <tr>
+          <th>Feature</th>
+          <th>Syntax</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>:hover</td>
+          <td>element:hover</td>
+          <td>Style on mouse hover</td>
+        </tr>
+        <tr>
+          <td>transition</td>
+          <td>transition:property duration ease;</td>
+          <td>Smooth animation</td>
+        </tr>
+        <tr>
+          <td>transform</td>
+          <td>scale(),translateY()</td>
+          <td>Visual movement</td>
+        </tr>
+      </tbody>
+    </table>
+    <h3>Designer Tips</h3>
+    <ul>
+      <li>Use transitions on buttons, cards, images, links</li>
+      <li>Keep durations short (0.2s-0.5s) for snappy feel</li>
+      <li>Combine with opacity, transform, box-shadow for best effects</li>
+    </ul>
+    <h4>DAY 15 COMPLETE</h4>
+    <h5>10/08/25</h5>
+  </body>
+</html>

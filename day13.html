@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DAY 13</title>
+    <style>
+      .floating-btn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background-color: crimson;
+      color: white;
+      padding: 12px 20px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+      z-index: 999;
+    }
+    .floating-btn:hover {
+        background-color: darkred;
+      }
+    </style>
+</head>
+<body>
+    <h1 style="text-align: center;color: brown;">Positioning(absolute, relative,fixed)</h1>
+    <a href="http://www.youtube.com/@Deepuugamer01" target="_blank" class="floating-btn">CHANNEL</a>
+    <ol>
+      <h3><li>Position: Static(Default)</li></h3>
+      <ul>
+        <li>This is the default position for all elements</li>
+        <li>The element appears in the normal document flow</li>
+        <li>You can't use 'top' ,'left' ,'right' or 'bottom' with it</li>
+      </ul>
+      <b>CSS</b>
+      <p style="color: green;">div{<br>
+        position:static;<br>
+      }<br>
+      </p>
+      <ul>
+        <li>Use when you don't need custom positioning</li>
+      </ul>
+      <h3><li>Position: relative</li></h3>
+      <ul>
+        <li>Moves the element relative to it's original position</li>
+        <li>The space it originally occupied is still reserved</li>
+        <li>You can use 'top', 'left', 'right', 'bottom'.</li>
+        <b>CSS</b>
+        <p style="color: green;">.box{<br>
+          position:relative;<br>
+          top:20px;<br>
+          left:20px;<br>
+        }<br>
+        </p>
+        <p>The box shifts 20px down and 30 px right from where it would normally be</p>
+      </ul>
+      <li>Position: absolute</li>
+      <ul>
+        <li>Removes the element from the normal flow</li>
+        <li>Positions it relative to the nearest positioned ancestor(relative, absolute or fixed)</li>
+        <li>If no such ancestor exists, it positions relative to the < html ></li>
+        <b>CSS</b>
+        <p style="color: green;" >.container{<br>
+          position:relative;<br>
+        }<br>
+        .box{<br>
+          position: absolute;<br>
+          top:10px;<br>
+          right:20px;<br>
+        }<br>
+        </p>
+        <p>The box will be placed inside <i style="color: green;">.container</i> at the top-right corner</p>
+      </ul>
+      <h3><li>Position:fixed</li></h3>
+      <ul>
+        <li>Positions the element relative to the viewport.</li>
+        <li>It stays in the same place even when the page is scrolled.</li>
+        <li>Great for sticky headers, footers or floating buttons</li>
+        <b>CSS</b>
+        <p style="color: green;">.navbar{<br>
+          position:fixed;<br>
+          top:0;<br>
+          left:0;<br>
+          width:100%;<br>
+          background:black;<br>
+          color:white;<br>
+        }<br>
+        </p>
+        <p>The navbar sticks to the top of the screen no matter how far you scroll.</p>
+      </ul>
+      <b>Example</b>
+      <b>HTML:</b>
+      <p style="color: green;">< div class = "container " >
+        < div class = " box relative " > Relative box < / div >
+        < div class = " box absolute " > Absolute box < / div >
+        < / div >
+        < div class = " fixed " > Fixed box < / div >
+      </p>
+      <b>CSS:</b>
+      <p style="color: green;">.container{<br>
+        position:relative;<br>
+        height:300px;<br>
+        background:#eee;<br>
+        margin-bottom:100px;<br>
+      }<br>
+      </p>
+      <p style="color: green;">.box{<br>
+        width:150px;<br>
+        heoght:100px;<br>
+        background:tomato;<br>
+        color:white;<br>
+        padding:10px;<br>
+      }<br>
+      </p>
+      <p style="color: green;">.relative{<br>
+        position:relative;<br>
+        top:20px;<br>
+        left:20px;<br>
+      }<br>
+      </p>
+      <p style="color: green;">.absolute{<br>
+        position:absolute;<br>
+        top:50px;<br>
+        right:20px;<br>
+        background:teal;<br>
+      }<br>
+      </p>
+      <p style="color: green;">.fixed{<br>
+        position:fixed;<br>
+        bottom:10px;<br>
+        right:10px;<br>
+        background:purple;<br>
+        color:white;<br>
+        padding:10px;<br>
+      }<br>
+      </p>
+      <h3>Quick Comparison Table</h3>
+      <table border="2">
+        <thead>
+          <tr>
+            <th>Positon Type</th>
+            <th>Moves From</th>
+            <th>Scrolls with page</th>
+            <th>Common Use</th>
+          </tr>
+          <tbody>
+            <tr>
+              <td>Static</td>
+              <td>Default flow</td>
+              <td>Yes</td>
+              <td>Normal Layout</td>
+            </tr>
+            <tr>
+              <td>Relative</td>
+              <td>Own position</td>
+              <td>Yes</td>
+              <td>Slight adjustments</td>
+            </tr>
+            <tr>
+              <td>Absolute</td>
+              <td>Nearest positoioned ancestor</td>
+              <td>No</td>
+              <td>Precise placement</td>
+            </tr>
+            <tr>
+              <td>Fixed</td>
+              <td>Viewport</td>
+              <td>No</td>
+              <td>Sticky UI elements</td>
+            </tr>
+          </tbody>
+        </thead>
+      </table>
+    </ol>
+    <h4>DAY 13 COMPLETE</h4>
+    <h5>08/08/25</h5>
+</body>
+</html>

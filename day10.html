@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DAY 10</title>
+</head>
+<body>
+    <h1>Box Model + Shadows</h1>
+    <ol>
+        <h3><li>Box Model</li></h3>
+        <p>The Box Model includes
+            <table>
+                <tr>
+                    <th>Layer</th>
+                    <th>Description</th>
+                </tr>
+                <tr>
+                    <td>content</td>
+                    <td>Text or image inside the box</td>
+                </tr>
+                <tr>
+                    <td>Padding</td>
+                    <td>Space between content and border</td>
+                </tr>
+                <tr>
+                    <td>Border</td>
+                    <td>Edge around the element</td>
+                </tr>
+                <tr>
+                    <td>Margin</td>
+                    <td>Space outside the element</td>
+                </tr>
+            </table>
+        </p>
+        <h4>Example</h4>
+        <b>CSS</b>
+        <p>.card {<br>
+            margin : 20 px;<br>
+            padding : 15 px;<br>
+            border : 2 px solid # ccc;<br>
+            background-color : # fff;<br>
+        }<br>
+        </p>
+        <h3><li>Width & Height</li></h3>
+        <p>Control the size of your boxes</p>
+        <h4>Syntax:</h4>
+        <b>CSS</b>
+        <p>.card {<br>
+            width : 300 px;<br>
+            height : 200 px;<br>
+        }<br>
+        </p>
+        <ul>
+            <li>You can also use:</li>
+            <ol>
+                <li>"%" for relative sizing</li>
+                <li>"auto:" to let browser decide</li>
+            </ol>
+        </ul>
+        <h3><li>Box Shadow</li></h3>
+        <p>Add depth and elevation to your elements</p>
+        <h4>Syntax:</h4>
+        <b>CSS</b><br>
+        <p>box-shadow: h- offset v- offset blur spread color;<br>
+        </p>
+        <h4>Example:</h4>
+            <b>CSS</b><br>
+            <p>.card {<br>
+                box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);<br>
+                }</p>
+                <table>
+                    <tr>
+                        <th>Value</th>
+                        <th>Meaning</th>
+                    </tr>
+                    <tr>
+                        <td>h-offset</td>
+                        <td>Horizontal shadow (right if positive)</td>
+                    </tr>
+                    <tr>
+                        <td>v-offset</td>
+                        <td>Vertical shadow (down if positive)</td>
+                    </tr>
+                    <tr>
+                        <td>blur</td>
+                        <td>Softness of shadow</td>
+                    </tr>
+                    <tr>
+                        <td>Spread</td>
+                        <td>Size of shadow</td>
+                    </tr>
+                    <tr>
+                        <td>Color</td>
+                        <td>Shadow color (use (rgba) for transparency)</td>
+                    </tr>
+                </table>
+        <h3><li>Text Shadow</li></h3>
+        <p>Make your text pop!</p>
+        <h4>Syntax:</h4>
+        <b>CSS</b><br>
+        <p>text-shadow: h-offset v-offset blur color;</p>
+        <h4>Example:</h4>
+        <b>CSS</b><br>
+        <p>h1 {<br>
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);<br>
+        }</p>
+    </ol>
+    <h4>DAY 10 COMPLETE</h4>
+    <h5>05/08/25</h5>
+</body>
+</html>

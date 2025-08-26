@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DAY 14</title>
+  </head>
+  <body>
+    <h1>What is Z-index</h1>
+    <p>
+      'Z-index' is a CSS property that controls the stacking order of elements
+      along the z-axis (front-to-back)
+    </p>
+    <ul>
+      <li>Higher'Z-index'= Closer to the viewer(on top)</li>
+      <li>Lower'Z-index'= Behind the other elements</li>
+      <li><b>CSS</b></li>
+      <p style="color: green">
+        .element{<br />
+        positon:relative;<br />
+        z-index:10;<br />
+        }<br />
+      </p>
+      <p>
+        Only works on elements with position:relative, absolute, fixed or
+        sticky.
+      </p>
+    </ul>
+    <h3>Real life Analogy</h3>
+    <i>Imagine You are placing papers on a desk:</i>
+    <ul>
+      <li>Paper with 'z-index:1' is at the bottom</li>
+      <li>Paper with 'z-index:100' is on top</li>
+      <li>You can layer them however you want</li>
+    </ul>
+    <h3>Example:Layering like a Designer</h3>
+    <b>HTML:</b>
+    <p style="color: green">
+      < div class = "background " > Background < / div > < div class = "card " >
+      Card < / div > < div class = "popup " > Popup < / div >
+    </p>
+    <b>CSS:</b>
+    <p style="color: green">
+      .background {<br />
+      position: absolute;<br />
+      top: 0;<br />
+      left: 0;<br />
+      width: 100%;<br />
+      height: 300px;<br />
+      background: lightgray;<br />
+      z-index: 1;<br />
+      }<br />
+      <br />
+      .card {<br />
+      position: absolute;<br />
+      top: 50px;<br />
+      left: 50px;<br />
+      width: 200px;<br />
+      height: 150px;<br />
+      background: white;<br />
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);<br />
+      z-index: 10;<br />
+      }<br />
+      <br />
+      .popup {<br />
+      position: absolute;<br />
+      top: 80px;<br />
+      left: 80px;<br />
+      width: 150px;<br />
+      height: 100px;<br />
+      background: tomato;<br />
+      color: white;<br />
+      padding: 10px;<br />
+      z-index: 999;<br />
+      }<br />
+    </p>
+    <h3>Result</h3>
+    <ul>
+      <li>'background' is at the bottom.</li>
+      <li>'card' appears above it.</li>
+      <li>'popup' appears on top of everything</li>
+    </ul>
+    <h3>Designer Tips for layering</h3>
+    <table border="1">
+      <thead>
+        <tr>
+          <th>Use Case</th>
+          <th>Z-index Strategy</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Model or popup</td>
+          <td>'z-index:999'or higher</td>
+        </tr>
+        <tr>
+          <td>Sticky header</td>
+          <td>'z-index:1000' to stay above content</td>
+        </tr>
+        <tr>
+          <td>Drop down menu</td>
+          <td>Higher than nav(z-index:500+)</td>
+        </tr>
+        <tr>
+          <td>Background image</td>
+          <td>Low value(z-index:1)</td>
+        </tr>
+      </tbody>
+    </table>
+    <h3>Common Mistakes</h3>
+    <ul>
+      <li>Forgetting to set 'position'-'z-index' won't work without it.</li>
+      <li>Using too many high values-keep it clean and consistent</li>
+      <li>Overlapping elements without clear stacking logic</li>
+    </ul>
+    <h4>DAY 14 COMPLETE</h4>
+    <h5>09/08/25</h5>
+  </body>
+</html>
